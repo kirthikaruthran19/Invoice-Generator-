@@ -1,0 +1,140 @@
+/* ==========================================
+   LARGE LAPTOPS
+========================================== */
+
+@media (max-width: 1200px) {
+
+    .invoice-container {
+        width: 96%;
+        padding: 25px;
+    }
+
+}
+
+
+/* ==========================================
+   TABLETS
+========================================== */
+
+@media (max-width: 992px) {
+
+    .page-title {
+        font-size: 34px;
+        text-align: center;
+    }
+
+    .invoice-header {
+        grid-template-columns: 1fr;
+    }
+
+    .summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .totals-section {
+        justify-content: center;
+    }
+
+    .totals-card {
+        max-width: 100%;
+    }
+
+    .button-area {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 768px) {
+
+    .invoice-container {
+        width: 95%;
+        padding: 20px;
+        margin: 20px auto;
+    }
+
+    .page-title {
+        font-size: 28px;
+    }
+
+    .section-title {
+        font-size: 22px;
+    }
+
+    .summary-title {
+        font-size: 24px;
+        text-align: center;
+    }
+
+    .totals-title {
+        font-size: 22px;
+    }
+
+    .button-area {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        width: 100%;
+    }
+
+    .invoice-table table {
+        min-width: 900px;
+    }
+
+}
+
+
+/* ==========================================
+   SMALL MOBILE
+========================================== */
+
+@media (max-width: 480px) {
+
+    .invoice-container {
+        padding: 15px;
+    }
+
+    .page-title {
+        font-size: 24px;
+    }
+
+    .section-title {
+        font-size: 20px;
+    }
+
+    .summary-title {
+        font-size: 20px;
+    }
+
+    .totals-title {
+        font-size: 20px;
+    }
+
+    .input-group label {
+        font-size: 14px;
+    }
+
+    .input-group input,
+    .input-group textarea,
+    .input-group select {
+        font-size: 14px;
+        padding: 12px;
+    }
+
+    .summary-row,
+    .summary-grand-total,
+    .total-row,
+    .grand-total-row {
+        font-size: 14px;
+    }
+
+}

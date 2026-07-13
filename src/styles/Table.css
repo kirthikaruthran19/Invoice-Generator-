@@ -1,0 +1,180 @@
+/* ==========================================
+   INVOICE TABLE
+========================================== */
+
+.invoice-table {
+    margin-top: 35px;
+}
+
+/* ==========================================
+   TABLE WRAPPER
+========================================== */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    background: #ffffff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* ==========================================
+   TABLE
+========================================== */
+
+.invoice-table table {
+    width: 100%;
+    min-width: 950px;
+    border-collapse: collapse;
+}
+
+/* ==========================================
+   TABLE HEADER
+========================================== */
+
+.invoice-table thead {
+    background: #2563eb;
+}
+
+.invoice-table th {
+    color: #ffffff;
+    padding: 16px;
+    font-size: 15px;
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+}
+
+/* ==========================================
+   TABLE BODY
+========================================== */
+
+.invoice-table td {
+    padding: 14px;
+    border-bottom: 1px solid #e5e7eb;
+    vertical-align: top;
+}
+
+.invoice-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.invoice-table tbody tr:nth-child(even) {
+    background: #f9fafb;
+}
+
+.invoice-table tbody tr:hover {
+    background: #eef4ff;
+}
+
+/* ==========================================
+   INPUTS
+========================================== */
+
+.invoice-table input,
+.invoice-table select {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    font-family: inherit;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    outline: none;
+    background: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.invoice-table input:focus,
+.invoice-table select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* ==========================================
+   TOTAL CELL
+========================================== */
+
+.total-cell {
+    font-weight: 700;
+    color: #16a34a;
+    white-space: nowrap;
+}
+
+/* ==========================================
+   AUTO DETECTED LABEL
+========================================== */
+
+.auto-text {
+    display: block;
+    margin-top: 6px;
+    font-size: 12px;
+    color: #16a34a;
+    font-weight: 600;
+}
+
+/* ==========================================
+   BUTTON AREA
+========================================== */
+
+.table-buttons {
+    margin-top: 20px;
+}
+
+/* ==========================================
+   ADD BUTTON
+========================================== */
+
+.primary-btn {
+    min-width: 170px;
+}
+
+/* ==========================================
+   REMOVE BUTTON
+========================================== */
+
+.delete-btn {
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #ef4444;
+    color: #ffffff;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+    background: #dc2626;
+}
+
+/* ==========================================
+   EMPTY TABLE
+========================================== */
+
+.empty-table {
+    text-align: center;
+    padding: 30px;
+    color: #6b7280;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+.table-wrapper::-webkit-scrollbar {
+    height: 8px;
+}
+
+.table-wrapper::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 20px;
+}
+
+.table-wrapper::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}

@@ -1,0 +1,142 @@
+/* ==========================================
+   INVOICE HEADER
+========================================== */
+
+.invoice-header {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+/* ==========================================
+   CLIENT DETAILS
+========================================== */
+
+.client-details {
+    margin-bottom: 35px;
+}
+
+/* ==========================================
+   INPUT GROUP
+========================================== */
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+/* ==========================================
+   LABEL
+========================================== */
+
+.input-group label {
+    font-size: 15px;
+    font-weight: 600;
+    color: #374151;
+    margin-bottom: 8px;
+}
+
+/* ==========================================
+   INPUT
+========================================== */
+
+.input-group input,
+.input-group textarea,
+.input-group select {
+    width: 100%;
+    padding: 14px 16px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    background: #ffffff;
+    font-size: 15px;
+    font-family: inherit;
+    color: #111827;
+    outline: none;
+    transition: all .3s ease;
+}
+
+/* ==========================================
+   TEXTAREA
+========================================== */
+
+.input-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* ==========================================
+   PLACEHOLDER
+========================================== */
+
+.input-group input::placeholder,
+.input-group textarea::placeholder {
+    color: #9ca3af;
+}
+
+/* ==========================================
+   FOCUS
+========================================== */
+
+.input-group input:focus,
+.input-group textarea:focus,
+.input-group select:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37,99,235,.15);
+}
+
+/* ==========================================
+   READ ONLY INPUT
+========================================== */
+
+.readonly-input {
+    background: #f3f4f6 !important;
+    color: #374151;
+    cursor: not-allowed;
+    font-weight: 600;
+}
+
+/* ==========================================
+   SMALL NOTE
+========================================== */
+
+.input-note {
+    margin-top: 8px;
+    font-size: 12px;
+    color: #6b7280;
+}
+
+/* ==========================================
+   CLIENT SECTION
+========================================== */
+
+.client-details {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 25px;
+    margin-top: 10px;
+}
+
+/* ==========================================
+   HEADER SECTION
+========================================== */
+
+.invoice-header {
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 14px;
+    padding: 25px;
+}
+
+/* ==========================================
+   SECTION TITLE
+========================================== */
+
+.section-title {
+    font-size: 24px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 20px;
+}

@@ -1,0 +1,80 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Poppins",sans-serif;
+    background:#f5f7fb;
+    color:#1f2937;
+}
+
+#root{
+    width:100%;
+}
+
+.invoice-container{
+    width:95%;
+    max-width:1400px;
+    margin:40px auto;
+    background:#ffffff;
+    border-radius:16px;
+    padding:30px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.page-title{
+    text-align:center;
+    font-size:40px;
+    font-weight:700;
+    color:#2563eb;
+    margin-bottom:35px;
+}
+
+.section-title{
+    font-size:28px;
+    font-weight:600;
+    margin-bottom:20px;
+}
+
+.button-area{
+    display:flex;
+    justify-content:flex-end;
+    gap:15px;
+    margin:35px 0;
+}
+
+.primary-btn{
+    background:#2563eb;
+    color:#fff;
+    border:none;
+    padding:14px 24px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.primary-btn:hover{
+    background:#1d4ed8;
+}
+
+.secondary-btn{
+    background:#6b7280;
+    color:#fff;
+    border:none;
+    padding:14px 24px;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.secondary-btn:hover{
+    background:#4b5563;
+}

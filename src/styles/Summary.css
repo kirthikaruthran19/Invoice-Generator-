@@ -1,0 +1,212 @@
+/* =====================================
+   TOTALS SECTION
+===================================== */
+
+.totals-section {
+    display: flex;
+    justify-content: flex-end;
+    margin: 35px 0;
+}
+
+.totals-card {
+    width: 100%;
+    max-width: 400px;
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 25px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.totals-title {
+    font-size: 26px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 20px;
+}
+
+.total-row,
+.grand-total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 16px 0;
+}
+
+.total-row span:first-child {
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.total-row span:last-child {
+    font-weight: 600;
+    color: #111827;
+}
+
+.total-divider {
+    height: 1px;
+    background: #d1d5db;
+    margin: 20px 0;
+}
+
+.grand-total-row {
+    font-size: 22px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+.grand-total-row span:last-child {
+    color: #16a34a;
+}
+
+
+/* =====================================
+   INVOICE SUMMARY
+===================================== */
+
+.invoice-summary {
+    margin-top: 40px;
+    padding: 30px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.summary-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 25px;
+}
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.summary-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.summary-label {
+    font-size: 14px;
+    color: #6b7280;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.summary-value {
+    font-size: 16px;
+    font-weight: 600;
+    color: #111827;
+    word-break: break-word;
+}
+
+.summary-total {
+    border-top: 1px solid #d1d5db;
+    padding-top: 20px;
+}
+
+.summary-row,
+.summary-grand-total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 15px 0;
+}
+
+.summary-row span:first-child {
+    color: #6b7280;
+    font-weight: 500;
+}
+
+.summary-row span:last-child {
+    font-weight: 600;
+    color: #111827;
+}
+
+.summary-divider {
+    height: 1px;
+    background: #d1d5db;
+    margin: 20px 0;
+}
+
+.summary-grand-total {
+    font-size: 22px;
+    font-weight: 700;
+    color: #2563eb;
+}
+
+.summary-grand-total span:last-child {
+    color: #16a34a;
+}
+
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 992px) {
+
+    .totals-section {
+        justify-content: center;
+    }
+
+    .totals-card {
+        max-width: 100%;
+    }
+
+    .summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .invoice-summary {
+        padding: 20px;
+    }
+
+    .summary-title {
+        text-align: center;
+        font-size: 24px;
+    }
+
+    .totals-title {
+        font-size: 22px;
+    }
+
+    .grand-total-row,
+    .summary-grand-total {
+        font-size: 20px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .invoice-summary {
+        padding: 15px;
+    }
+
+    .summary-title {
+        font-size: 22px;
+    }
+
+    .totals-title {
+        font-size: 20px;
+    }
+
+    .total-row,
+    .summary-row,
+    .grand-total-row,
+    .summary-grand-total {
+        font-size: 15px;
+    }
+
+}
